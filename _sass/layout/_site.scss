@@ -1,0 +1,217 @@
+/* ==========================================================================
+   SITE-WIDE CONTENT PATTERNS
+   One accent colour, one heading treatment, one list pattern. Used by the
+   Education, Research, Experience and Projects pages and the home page.
+   ========================================================================== */
+
+/* Headings: a single treatment at every level */
+.page__content {
+  h1, h2, h3, h4 {
+    color: var(--global-text-color);
+    text-decoration: none;
+    text-indent: 0;
+  }
+
+  h2 {
+    margin-top: 2em;
+    padding-bottom: 0.4em;
+    border-bottom: 1px solid var(--global-border-color);
+  }
+
+  h3 {
+    margin-top: 1.6em;
+  }
+}
+
+/* Section intro line used under page titles */
+.page__lead,
+.site-intro {
+  color: var(--global-text-color-light);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 44em;
+}
+
+/* Muted meta text (dates, locations, counts) */
+.site-meta {
+  color: var(--global-text-color-light);
+  font-size: 0.9rem;
+}
+
+/* Subtle, bordered link buttons (contact row, project links) */
+.site-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em;
+  margin: 1em 0 0;
+  padding: 0;
+  list-style: none;
+
+  a,
+  span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    padding: 0.35em 0.8em;
+    border: 1px solid var(--global-border-color);
+    border-radius: $border-radius;
+    font-size: 0.9rem;
+    color: var(--global-text-color);
+    text-decoration: none;
+    transition: $global-transition;
+
+    &:hover {
+      border-color: var(--global-base-color);
+      color: var(--global-base-color);
+    }
+  }
+
+  i {
+    width: 1em;
+    text-align: center;
+  }
+}
+
+/* ==========================================================================
+   LIST: projects & research tools
+   ========================================================================== */
+
+.repo-list {
+  margin: 1.2em 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--global-border-color);
+}
+
+.repo-list__item {
+  display: grid;
+  grid-template-columns: 2.25rem 1fr;
+  gap: 0.9rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.repo-list__icon {
+  font-size: 1.25rem;
+  color: var(--global-base-color);
+  padding-top: 0.15rem;
+  text-align: center;
+}
+
+.repo-list__title {
+  margin: 0 0 0.25em;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.3;
+
+  a {
+    color: var(--global-text-color);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--global-base-color);
+      text-decoration: underline;
+    }
+  }
+}
+
+.repo-list__desc {
+  margin: 0 0 0.5em;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--global-text-color);
+}
+
+.repo-list__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1.2em;
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+
+  a {
+    color: var(--global-base-color);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.repo-list__lang::before {
+  content: "";
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  margin-right: 0.45em;
+  border-radius: 50%;
+  background: var(--lang-color, var(--global-text-color-light));
+}
+
+.repo-subheading {
+  margin-top: 2.5em;
+}
+
+/* ==========================================================================
+   TIMELINE: experience
+   ========================================================================== */
+
+.timeline {
+  position: relative;
+  margin: 1.5em 0 0;
+  padding: 0 0 0 1.5rem;
+  list-style: none;
+  border-left: 2px solid var(--global-border-color);
+}
+
+.timeline__item {
+  position: relative;
+  margin: 0 0 2.25em;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: calc(-1.5rem - 6px);
+    top: 0.45em;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--global-base-color);
+    box-shadow: 0 0 0 4px var(--global-bg-color);
+  }
+}
+
+.timeline__date {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--global-base-color);
+  margin-bottom: 0.2em;
+}
+
+.timeline__title {
+  margin: 0 0 0.2em;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.timeline__org {
+  margin: 0 0 0.5em;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--global-text-color);
+}
+
+.timeline__body {
+  margin: 0 0 0.5em;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.timeline__meta {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+}

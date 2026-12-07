@@ -1,0 +1,206 @@
+/* ==========================================================================
+   FORMAL LAYER
+   Editorial, academic look: warm paper background, ink text, one navy accent,
+   serif headings and body copy, hairline rules, and restrained cards.
+   Loaded last so it overrides the theme and the shared site patterns.
+   ========================================================================== */
+
+$formal-serif : "Charter", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+$formal-sans  : -apple-system, "Helvetica Neue", Arial, sans-serif;
+
+:root {
+  --global-base-color:               #1f3b5c;
+  --global-bg-color:                 #faf8f4;
+  --global-footer-bg-color:          #f1ede4;
+  --global-border-color:             #e2dccf;
+  --global-dark-border-color:        #c9c1af;
+  --global-code-background-color:    #f3efe6;
+  --global-code-text-color:          #2b2823;
+  --global-fig-caption-color:        #6b655a;
+  --global-link-color:               #1f3b5c;
+  --global-link-color-hover:         #0f2238;
+  --global-link-color-visited:       #4a5a70;
+  --global-masthead-link-color:      #2b2823;
+  --global-masthead-link-color-hover:#1f3b5c;
+  --global-text-color:               #24211c;
+  --global-text-color-light:         #6b655a;
+  --global-thead-color:              #efeadf;
+}
+
+html[data-theme="dark"] {
+  --global-base-color:               #a9c2e0;
+  --global-bg-color:                 #151412;
+  --global-footer-bg-color:          #1d1c19;
+  --global-border-color:             #2e2c27;
+  --global-dark-border-color:        #45413a;
+  --global-code-background-color:    #1e1d1a;
+  --global-code-text-color:          #e6e1d6;
+  --global-fig-caption-color:        #9a9488;
+  --global-link-color:               #a9c2e0;
+  --global-link-color-hover:         #d6e4f5;
+  --global-link-color-visited:       #8d9fb8;
+  --global-masthead-link-color:      #e6e1d6;
+  --global-masthead-link-color-hover:#a9c2e0;
+  --global-text-color:               #e6e1d6;
+  --global-text-color-light:         #9a9488;
+  --global-thead-color:              #22211d;
+}
+
+/* ---------- Base typography ---------- */
+body {
+  font-family: $formal-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $formal-serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+/* Masthead, nav, sidebar and meta keep a clean sans for contrast */
+.masthead, .navicon, .greedy-nav, .sidebar, .page__meta, .site-meta, .repo-list__meta, .timeline__meta, .site-links, .page__footer, .search__toggle {
+  font-family: $formal-sans;
+}
+
+.masthead {
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.masthead__menu-item a,
+.greedy-nav a {
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.masthead__menu-item--lg a .masthead__brand-last {
+  color: var(--global-text-color);
+  background-color: transparent;
+  padding: 0;
+}
+
+html[data-theme="dark"] .masthead__menu-item--lg a .masthead__brand-last {
+  color: var(--global-text-color);
+  background-color: transparent;
+}
+
+.masthead__brand, .site-title {
+  font-family: $formal-serif;
+  font-weight: 600;
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+/* ---------- Page title and lead ---------- */
+.page__title,
+.page__content h1 {
+  font-size: 2.35em;
+  font-weight: 600;
+  margin-bottom: 0.3em;
+}
+
+.page__lead,
+.site-intro {
+  font-family: $formal-serif;
+  font-style: italic;
+  font-size: 1.12em;
+  color: var(--global-text-color-light);
+}
+
+/* ---------- Section headings ---------- */
+.page__content {
+  h2 {
+    font-size: 1.55em;
+    margin-top: 2.4em;
+    margin-left: 0;
+    padding-left: 0;
+    text-indent: 0;
+    padding-bottom: 0.35em;
+    border-bottom: 1px solid var(--global-border-color);
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 2.5rem;
+      height: 2px;
+      background: var(--global-base-color);
+    }
+  }
+
+  h3 {
+    font-size: 1.15em;
+    padding-left: 0;
+    text-indent: 0;
+    margin-top: 1.8em;
+    color: var(--global-text-color);
+  }
+}
+
+/* ---------- Project cards ---------- */
+.repo-list__item {
+  border: 1px solid var(--global-border-color);
+  border-radius: 6px;
+  background: transparent;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    border-color: var(--global-dark-border-color);
+    box-shadow: 0 6px 18px rgba(31, 59, 92, 0.06);
+  }
+}
+
+.repo-list__title {
+  font-family: $formal-serif;
+  font-size: 1.2em;
+  font-weight: 600;
+}
+
+.repo-list__desc {
+  font-family: $formal-serif;
+}
+
+/* ---------- Experience timeline ---------- */
+.timeline__item {
+  border-left: 1px solid var(--global-border-color);
+  padding-left: 1.4rem;
+}
+
+.timeline__title {
+  font-family: $formal-serif;
+  font-size: 1.2em;
+}
+
+.timeline__date {
+  font-family: $formal-sans;
+  font-size: 0.8em;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--global-text-color-light);
+}
+
+/* ---------- Contact buttons ---------- */
+.site-links a,
+.site-links span {
+  font-family: $formal-sans;
+  border-radius: 999px;
+  padding: 0.4em 0.95em;
+  background: transparent;
+}
+
+/* ---------- Footer ---------- */
+.page__footer,
+.page__footer-follow,
+.page__footer-copyright {
+  font-family: $formal-sans;
+  font-size: 0.85em;
+  color: var(--global-text-color-light);
+}

@@ -7,29 +7,6 @@ author_profile: true
 
 {% include base_path %}
 
-<style>
-html[data-theme="dark"] h2,
-html[data-theme="dark"] h3 {
-  color: #e6edf3;
-}
-h2, h3 {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 6px;
-}
-h2 {
-  text-decoration-color: #ef4444;
-}
-h3 {
-  text-decoration-color: #10b981;
-}
-html[data-theme="dark"] h2 {
-  text-decoration-color: #f87171;
-}
-html[data-theme="dark"] h3 {
-  text-decoration-color: #34d399;
-}
-</style>
 
 ## Research Overview
 
@@ -77,7 +54,7 @@ Leading a software development team of ~15 developers building and maintaining R
 **Products:**
 - [**Juniper**](https://juniper.codethecure.app): Symptom-aware care calendar for treatment tracking
 - [**KeyCog**](https://keycog.codethecure.app): ML-based CICI (Chemotherapy-Induced Cognitive Impairment) detection via keystroke dynamics. Features the team-designed **Temporal Dynamics Engine**, an Isolation Forest Model that analyzes typing dynamics and rhythms to estimate chemotherapy-induced cognitive impairment trajectory and automatically adapt UI/UX to the user's current cognitive state.
-- [**Rivertide**](https://codethecure.github.io/rivertide-website/): Voice-as-an-OS productivity hub for cancer patients
+- [**Rivertide**](https://codethecure.app/leafy/rivertide): Voice-as-an-OS productivity hub for cancer patients
 - [**Leafy**](https://codethecure.app/leafy): Voice-to-text writing assistant for cancer patients experiencing chemo brain and brain fog. Free, open source, runs locally on your Mac.
 
 ---
